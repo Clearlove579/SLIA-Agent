@@ -1,0 +1,82 @@
+# ============================
+# Python 缓存
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# ============================
+# 虚拟环境
+# ============================
+venv/
+env/
+.venv/
+miniconda3/
+pipenv/
+Pipfile.lock
+
+# ============================
+# 本地数据 / 运行时文件（绝对不能上传）
+# ============================
+
+# SQLite 数据库 & WAL 临时文件
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# Docker 持久化数据卷
+volumes/
+
+# 下载的论文 PDF
+downloads/
+*.pdf
+
+# Milvus / OpenSearch 本地数据
+milvus_data/
+opensearch_data/
+
+# 解析结果（脚本产出）
+parsed_results/
+
+# 聊天会话记录（用户隐私数据）
+ui_chat_histories/
+chat_sessions.json
+
+# BM25 模型文件（脚本生成的二进制/序列化文件）
+bm25_model.json
+
+# 评估数据集（本地生成）
+eval_dataset.json
+
+# ============================
+# 本地环境变量和密钥
+# ============================
+.env
+.env.*
+!.env.example
+
+# ============================
+# IDE / 编辑器
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================
+# Claude Code 本地配置
+# ============================
+.claude/
+
+# ============================
+# 日志文件
+# ============================
+*.log
+logs/

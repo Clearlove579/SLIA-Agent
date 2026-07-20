@@ -1,0 +1,19 @@
+{
+    "skills": [
+        {
+            "type": "local",
+            "path": "./skills/arxiv_search.py",
+            "name": "arxiv_search"
+        },
+        {
+            "type": "local",
+            "path": "./skills/pubmed_search.py",
+            "name": "pubmed_search"
+        },
+        {
+            "type": "local",
+            "path": "./skills/text_utils.py",
+            "name": "word_counter"
+        }
+    ]
+}
